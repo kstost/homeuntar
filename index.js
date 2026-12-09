@@ -4,6 +4,12 @@ import md5File from "md5-file";
 import CUtil from "./CUtil.js";
 import shellExec from "./shellExec.js";
 const homeitms = `
+.cokactele	
+.cokacdir	
+business-server	
+contact-server	
+hello-server	
+seungtae-server
 AWSInst
 MEMO.txt
 SYSTEMLOGKEN
