@@ -38,7 +38,7 @@ videologsmaller
 yeujudge
 zipping_adv_z005.py
 zipping_z005.py
-`.trim().split('\n');
+`.trim().split('\n').map(v => v.trim()).filter(Boolean);
 
 const isItem = (path) => CUtil.isDir(path) || CUtil.isFile(path);
 const getBackupFilename = async () => {
